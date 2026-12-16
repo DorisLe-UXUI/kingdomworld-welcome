@@ -721,3 +721,4 @@ section>.w>.swipe:has(+.grid),.swipe:has(+.grid){display:none!important}
 .quiet .spk0::after{opacity:1;scale:1}.quiet .spk0{animation:nudge 2.6s ease-in-out infinite}@keyframes nudge{0%,70%,100%{rotate:0deg}76%{rotate:-11deg}84%{rotate:10deg}92%{rotate:-5deg}}
 @media(max-width:560px){.spk0::after{font-size:17px;padding:8px 11px;left:calc(100% + 9px)}}
 [data-at=login] .spk0::after{content:none}
+@media(min-width:561px) and (max-width:1060px){.sg-bubble>.sb,.sg-chalk>.sb{margin-top:54px!important}}
